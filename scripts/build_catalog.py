@@ -30,7 +30,10 @@ ENV_ROOT_RE = re.compile(r"^\$\{([^}]+)\}(?:/|$)")
 WINDOWS_ABSOLUTE_RE = re.compile(r"^[A-Za-z]:[\\/]")
 VENDOR_ASSETS = Path("assets/vendor/pico")
 BRAND_MARK_ASSET = Path("assets/robonix-mark.svg")
-LEGACY_MISSING_LICENSE = {"robonix.robot.wheeltec.r550"}
+LEGACY_MISSING_LICENSE = {
+    "robonix.robot.wheeltec.r550",
+    "robonix.robot.wheeltec_robot",
+}
 PREVIEW_SIZES = ((380, 285), (720, 540))
 PREVIEW_WEBP_QUALITY = 76
 
